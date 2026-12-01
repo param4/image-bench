@@ -52,8 +52,10 @@ Not run: Boogu-Image-0.1 Edit (needs its own repo + flash-attn build; optional).
 - **New characters:** Qwen 2.1 Turbo (most realistic); Z-Image if speed matters.
 - **Objects:** all good; FLUX.2 klein fastest (~1 s).
 
-## Local consumer GPU (pending your GPU/VRAM)
-Peak VRAM bf16 without offload: FLUX.2 klein ~19 GB (13 GB with offload per BFL), Z-Image ~23 GB (GGUF/fp8 fits 12-16 GB), MOSS ~30 GB, Qwen 2.1 Turbo ~40-44 GB, Qwen-Edit 2511 ~42 GB with CPU offload (GGUF Q4 fits ~16-24 GB, slow).
+## Where to run
+Local machine is an Apple M2 with 8 GB RAM, so none of these models run locally in practice. Run everything on Modal (L40S, ~$2.40/hr all-in, $30/mo free).
+Approx. cost per image (excluding ~25 s model load per session): FLUX.2 klein $0.001 · Z-Image $0.003 · Qwen 2.1 Turbo $0.003 (T2I) / $0.02-0.04 (identity) · MOSS $0.025 · Qwen-Edit 2511 $0.09-0.12.
+Per ~84-still episode: Qwen 2.1 Turbo identity ≈ $2.5; Qwen-Edit 2511 ≈ $9 (too slow; needs the Lightning 8-step LoRA, est. ~$1.5).
 
 ## BTTH objects & scenes (novel parts 1-500, Cultivation Tales STYLE block)
 Fire Lotus, Eternal Ruler, Qi Refining Pagoda, Medicine Cauldron; Emperor Yan's flame giant, Pill Hall (丹殿), Tianmo Mountains, Illusionary Realm.
