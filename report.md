@@ -54,3 +54,11 @@ Not run: Boogu-Image-0.1 Edit (needs its own repo + flash-attn build; optional).
 
 ## Local consumer GPU (pending your GPU/VRAM)
 Peak VRAM bf16 without offload: FLUX.2 klein ~19 GB (13 GB with offload per BFL), Z-Image ~23 GB (GGUF/fp8 fits 12-16 GB), MOSS ~30 GB, Qwen 2.1 Turbo ~40-44 GB, Qwen-Edit 2511 ~42 GB with CPU offload (GGUF Q4 fits ~16-24 GB, slow).
+
+## BTTH objects & scenes (novel parts 1-500, Cultivation Tales STYLE block)
+Fire Lotus, Eternal Ruler, Qi Refining Pagoda, Medicine Cauldron; Emperor Yan's flame giant, Pill Hall (丹殿), Tianmo Mountains, Illusionary Realm.
+- **MOSS** best overall for BTTH epic look (true flame giant, fire lotus, pagoda, cauldron, Tianmo) but ~38 s/img.
+- **Qwen 2.1 Turbo** best Pill Hall (cauldron-shaped + correct 丹殿); darker/muted elsewhere.
+- **Z-Image** strong Illusionary Realm, 丹殿 correct; misses "giant"/"ruler" concepts.
+- **FLUX.2 klein** good objects, garbles Chinese text, no real giant.
+- BTTH run cost ≈ $0.50; total spend ≈ $1.82.
